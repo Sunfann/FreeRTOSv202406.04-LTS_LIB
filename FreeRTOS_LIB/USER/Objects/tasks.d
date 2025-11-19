@@ -1,0 +1,16 @@
+.\objects\tasks.o: ..\SRC\tasks.c
+.\objects\tasks.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\tasks.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\objects\tasks.o: ..\INC\FreeRTOS.h
+.\objects\tasks.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\tasks.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\tasks.o: ..\..\FreeRTOS_LIB\FreeRTOSConfig.h
+.\objects\tasks.o: ..\INC\projdefs.h
+.\objects\tasks.o: ..\INC\portable.h
+.\objects\tasks.o: ..\INC\deprecated_definitions.h
+.\objects\tasks.o: ..\PORT\portmacro.h
+.\objects\tasks.o: ..\INC\mpu_wrappers.h
+.\objects\tasks.o: ..\INC\task.h
+.\objects\tasks.o: ..\INC\list.h
+.\objects\tasks.o: ..\INC\timers.h
+.\objects\tasks.o: ..\INC\stack_macros.h

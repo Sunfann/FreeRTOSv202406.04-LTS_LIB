@@ -1,0 +1,127 @@
+Dependencies for Project 'FreeRTOS_Lib', Target 'FreeRTOS_Lib': (DO NOT MODIFY !)
+F (..\PORT\heap_4.c)(0x68F907AE)(-c --cpu Cortex-M4.fp -g -O0 --apcs=interwork --split_sections -I..\INC -I..\PORT -I..\..\FreeRTOS_LIB-I C:\Users\sfann\Desktop\新建文件夹\FreeRTOS\FreeRTOSv202406.04-LTS_LIB\FreeRTOS_LIB\USER\RTE-I D:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.5.0-I D:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F405xx-o .\objects\heap_4.o --omf_browse .\objects\heap_4.crf --depend .\objects\heap_4.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5475F300)
+I (..\INC\FreeRTOS.h)(0x68F907AE)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\..\FreeRTOS_LIB\FreeRTOSConfig.h)(0x690CC17A)
+I (..\INC\projdefs.h)(0x68F907AE)
+I (..\INC\portable.h)(0x68F907AE)
+I (..\INC\deprecated_definitions.h)(0x68F907AE)
+I (..\PORT\portmacro.h)(0x68F907AE)
+I (..\INC\mpu_wrappers.h)(0x68F907AE)
+I (..\INC\task.h)(0x68F907AE)
+I (..\INC\list.h)(0x68F907AE)
+F (..\PORT\port.c)(0x690C69C3)(-c --cpu Cortex-M4.fp -g -O0 --apcs=interwork --split_sections -I..\INC -I..\PORT -I..\..\FreeRTOS_LIB-I C:\Users\sfann\Desktop\新建文件夹\FreeRTOS\FreeRTOSv202406.04-LTS_LIB\FreeRTOS_LIB\USER\RTE-I D:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.5.0-I D:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F405xx-o .\objects\port.o --omf_browse .\objects\port.crf --depend .\objects\port.d)
+I (..\INC\FreeRTOS.h)(0x68F907AE)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\..\FreeRTOS_LIB\FreeRTOSConfig.h)(0x690CC17A)
+I (..\INC\projdefs.h)(0x68F907AE)
+I (..\INC\portable.h)(0x68F907AE)
+I (..\INC\deprecated_definitions.h)(0x68F907AE)
+I (..\PORT\portmacro.h)(0x68F907AE)
+I (..\INC\mpu_wrappers.h)(0x68F907AE)
+I (..\INC\task.h)(0x68F907AE)
+I (..\INC\list.h)(0x68F907AE)
+F (..\SRC\croutine.c)(0x68F907AE)(-c --cpu Cortex-M4.fp -g -O0 --apcs=interwork --split_sections -I..\INC -I..\PORT -I..\..\FreeRTOS_LIB-I C:\Users\sfann\Desktop\新建文件夹\FreeRTOS\FreeRTOSv202406.04-LTS_LIB\FreeRTOS_LIB\USER\RTE-I D:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.5.0-I D:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F405xx-o .\objects\croutine.o --omf_browse .\objects\croutine.crf --depend .\objects\croutine.d)
+I (..\INC\FreeRTOS.h)(0x68F907AE)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\..\FreeRTOS_LIB\FreeRTOSConfig.h)(0x690CC17A)
+I (..\INC\projdefs.h)(0x68F907AE)
+I (..\INC\portable.h)(0x68F907AE)
+I (..\INC\deprecated_definitions.h)(0x68F907AE)
+I (..\PORT\portmacro.h)(0x68F907AE)
+I (..\INC\mpu_wrappers.h)(0x68F907AE)
+I (..\INC\task.h)(0x68F907AE)
+I (..\INC\list.h)(0x68F907AE)
+I (..\INC\croutine.h)(0x68F907AE)
+F (..\SRC\event_groups.c)(0x68F907AE)(-c --cpu Cortex-M4.fp -g -O0 --apcs=interwork --split_sections -I..\INC -I..\PORT -I..\..\FreeRTOS_LIB-I C:\Users\sfann\Desktop\新建文件夹\FreeRTOS\FreeRTOSv202406.04-LTS_LIB\FreeRTOS_LIB\USER\RTE-I D:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.5.0-I D:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F405xx-o .\objects\event_groups.o --omf_browse .\objects\event_groups.crf --depend .\objects\event_groups.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5475F300)
+I (..\INC\FreeRTOS.h)(0x68F907AE)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\..\FreeRTOS_LIB\FreeRTOSConfig.h)(0x690CC17A)
+I (..\INC\projdefs.h)(0x68F907AE)
+I (..\INC\portable.h)(0x68F907AE)
+I (..\INC\deprecated_definitions.h)(0x68F907AE)
+I (..\PORT\portmacro.h)(0x68F907AE)
+I (..\INC\mpu_wrappers.h)(0x68F907AE)
+I (..\INC\task.h)(0x68F907AE)
+I (..\INC\list.h)(0x68F907AE)
+I (..\INC\timers.h)(0x68F907AE)
+I (..\INC\event_groups.h)(0x68F907AE)
+F (..\SRC\list.c)(0x68F907AE)(-c --cpu Cortex-M4.fp -g -O0 --apcs=interwork --split_sections -I..\INC -I..\PORT -I..\..\FreeRTOS_LIB-I C:\Users\sfann\Desktop\新建文件夹\FreeRTOS\FreeRTOSv202406.04-LTS_LIB\FreeRTOS_LIB\USER\RTE-I D:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.5.0-I D:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F405xx-o .\objects\list.o --omf_browse .\objects\list.crf --depend .\objects\list.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5475F300)
+I (..\INC\FreeRTOS.h)(0x68F907AE)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\..\FreeRTOS_LIB\FreeRTOSConfig.h)(0x690CC17A)
+I (..\INC\projdefs.h)(0x68F907AE)
+I (..\INC\portable.h)(0x68F907AE)
+I (..\INC\deprecated_definitions.h)(0x68F907AE)
+I (..\PORT\portmacro.h)(0x68F907AE)
+I (..\INC\mpu_wrappers.h)(0x68F907AE)
+I (..\INC\list.h)(0x68F907AE)
+F (..\SRC\queue.c)(0x68F907AE)(-c --cpu Cortex-M4.fp -g -O0 --apcs=interwork --split_sections -I..\INC -I..\PORT -I..\..\FreeRTOS_LIB-I C:\Users\sfann\Desktop\新建文件夹\FreeRTOS\FreeRTOSv202406.04-LTS_LIB\FreeRTOS_LIB\USER\RTE-I D:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.5.0-I D:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F405xx-o .\objects\queue.o --omf_browse .\objects\queue.crf --depend .\objects\queue.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5475F300)
+I (..\INC\FreeRTOS.h)(0x68F907AE)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\..\FreeRTOS_LIB\FreeRTOSConfig.h)(0x690CC17A)
+I (..\INC\projdefs.h)(0x68F907AE)
+I (..\INC\portable.h)(0x68F907AE)
+I (..\INC\deprecated_definitions.h)(0x68F907AE)
+I (..\PORT\portmacro.h)(0x68F907AE)
+I (..\INC\mpu_wrappers.h)(0x68F907AE)
+I (..\INC\task.h)(0x68F907AE)
+I (..\INC\list.h)(0x68F907AE)
+I (..\INC\queue.h)(0x68F907AE)
+F (..\SRC\stream_buffer.c)(0x68F907AE)(-c --cpu Cortex-M4.fp -g -O0 --apcs=interwork --split_sections -I..\INC -I..\PORT -I..\..\FreeRTOS_LIB-I C:\Users\sfann\Desktop\新建文件夹\FreeRTOS\FreeRTOSv202406.04-LTS_LIB\FreeRTOS_LIB\USER\RTE-I D:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.5.0-I D:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F405xx-o .\objects\stream_buffer.o --omf_browse .\objects\stream_buffer.crf --depend .\objects\stream_buffer.d)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5475F300)
+I (..\INC\FreeRTOS.h)(0x68F907AE)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\..\FreeRTOS_LIB\FreeRTOSConfig.h)(0x690CC17A)
+I (..\INC\projdefs.h)(0x68F907AE)
+I (..\INC\portable.h)(0x68F907AE)
+I (..\INC\deprecated_definitions.h)(0x68F907AE)
+I (..\PORT\portmacro.h)(0x68F907AE)
+I (..\INC\mpu_wrappers.h)(0x68F907AE)
+I (..\INC\task.h)(0x68F907AE)
+I (..\INC\list.h)(0x68F907AE)
+I (..\INC\stream_buffer.h)(0x68F907AE)
+F (..\SRC\tasks.c)(0x68F907AE)(-c --cpu Cortex-M4.fp -g -O0 --apcs=interwork --split_sections -I..\INC -I..\PORT -I..\..\FreeRTOS_LIB-I C:\Users\sfann\Desktop\新建文件夹\FreeRTOS\FreeRTOSv202406.04-LTS_LIB\FreeRTOS_LIB\USER\RTE-I D:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.5.0-I D:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F405xx-o .\objects\tasks.o --omf_browse .\objects\tasks.crf --depend .\objects\tasks.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5475F300)
+I (..\INC\FreeRTOS.h)(0x68F907AE)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\..\FreeRTOS_LIB\FreeRTOSConfig.h)(0x690CC17A)
+I (..\INC\projdefs.h)(0x68F907AE)
+I (..\INC\portable.h)(0x68F907AE)
+I (..\INC\deprecated_definitions.h)(0x68F907AE)
+I (..\PORT\portmacro.h)(0x68F907AE)
+I (..\INC\mpu_wrappers.h)(0x68F907AE)
+I (..\INC\task.h)(0x68F907AE)
+I (..\INC\list.h)(0x68F907AE)
+I (..\INC\timers.h)(0x68F907AE)
+I (..\INC\stack_macros.h)(0x68F907AE)
+F (..\SRC\timers.c)(0x68F907AE)(-c --cpu Cortex-M4.fp -g -O0 --apcs=interwork --split_sections -I..\INC -I..\PORT -I..\..\FreeRTOS_LIB-I C:\Users\sfann\Desktop\新建文件夹\FreeRTOS\FreeRTOSv202406.04-LTS_LIB\FreeRTOS_LIB\USER\RTE-I D:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.5.0-I D:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F405xx-o .\objects\timers.o --omf_browse .\objects\timers.crf --depend .\objects\timers.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5475F300)
+I (..\INC\FreeRTOS.h)(0x68F907AE)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\..\FreeRTOS_LIB\FreeRTOSConfig.h)(0x690CC17A)
+I (..\INC\projdefs.h)(0x68F907AE)
+I (..\INC\portable.h)(0x68F907AE)
+I (..\INC\deprecated_definitions.h)(0x68F907AE)
+I (..\PORT\portmacro.h)(0x68F907AE)
+I (..\INC\mpu_wrappers.h)(0x68F907AE)
+I (..\INC\task.h)(0x68F907AE)
+I (..\INC\list.h)(0x68F907AE)
+I (..\INC\queue.h)(0x68F907AE)
+I (..\INC\timers.h)(0x68F907AE)

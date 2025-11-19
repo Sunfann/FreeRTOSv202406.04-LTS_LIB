@@ -1,0 +1,14 @@
+.\objects\heap_4.o: ..\PORT\heap_4.c
+.\objects\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\objects\heap_4.o: ..\INC\FreeRTOS.h
+.\objects\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\heap_4.o: ..\..\FreeRTOS_LIB\FreeRTOSConfig.h
+.\objects\heap_4.o: ..\INC\projdefs.h
+.\objects\heap_4.o: ..\INC\portable.h
+.\objects\heap_4.o: ..\INC\deprecated_definitions.h
+.\objects\heap_4.o: ..\PORT\portmacro.h
+.\objects\heap_4.o: ..\INC\mpu_wrappers.h
+.\objects\heap_4.o: ..\INC\task.h
+.\objects\heap_4.o: ..\INC\list.h

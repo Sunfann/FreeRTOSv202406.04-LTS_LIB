@@ -1,0 +1,14 @@
+.\objects\stream_buffer.o: ..\SRC\stream_buffer.c
+.\objects\stream_buffer.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\objects\stream_buffer.o: ..\INC\FreeRTOS.h
+.\objects\stream_buffer.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\stream_buffer.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\stream_buffer.o: ..\..\FreeRTOS_LIB\FreeRTOSConfig.h
+.\objects\stream_buffer.o: ..\INC\projdefs.h
+.\objects\stream_buffer.o: ..\INC\portable.h
+.\objects\stream_buffer.o: ..\INC\deprecated_definitions.h
+.\objects\stream_buffer.o: ..\PORT\portmacro.h
+.\objects\stream_buffer.o: ..\INC\mpu_wrappers.h
+.\objects\stream_buffer.o: ..\INC\task.h
+.\objects\stream_buffer.o: ..\INC\list.h
+.\objects\stream_buffer.o: ..\INC\stream_buffer.h

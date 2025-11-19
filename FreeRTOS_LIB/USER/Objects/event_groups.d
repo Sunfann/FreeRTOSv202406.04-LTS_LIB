@@ -1,0 +1,15 @@
+.\objects\event_groups.o: ..\SRC\event_groups.c
+.\objects\event_groups.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\event_groups.o: ..\INC\FreeRTOS.h
+.\objects\event_groups.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\event_groups.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\event_groups.o: ..\..\FreeRTOS_LIB\FreeRTOSConfig.h
+.\objects\event_groups.o: ..\INC\projdefs.h
+.\objects\event_groups.o: ..\INC\portable.h
+.\objects\event_groups.o: ..\INC\deprecated_definitions.h
+.\objects\event_groups.o: ..\PORT\portmacro.h
+.\objects\event_groups.o: ..\INC\mpu_wrappers.h
+.\objects\event_groups.o: ..\INC\task.h
+.\objects\event_groups.o: ..\INC\list.h
+.\objects\event_groups.o: ..\INC\timers.h
+.\objects\event_groups.o: ..\INC\event_groups.h

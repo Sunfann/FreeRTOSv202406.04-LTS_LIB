@@ -1,0 +1,13 @@
+.\objects\croutine.o: ..\SRC\croutine.c
+.\objects\croutine.o: ..\INC\FreeRTOS.h
+.\objects\croutine.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\croutine.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\croutine.o: ..\..\FreeRTOS_LIB\FreeRTOSConfig.h
+.\objects\croutine.o: ..\INC\projdefs.h
+.\objects\croutine.o: ..\INC\portable.h
+.\objects\croutine.o: ..\INC\deprecated_definitions.h
+.\objects\croutine.o: ..\PORT\portmacro.h
+.\objects\croutine.o: ..\INC\mpu_wrappers.h
+.\objects\croutine.o: ..\INC\task.h
+.\objects\croutine.o: ..\INC\list.h
+.\objects\croutine.o: ..\INC\croutine.h

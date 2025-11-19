@@ -1,0 +1,12 @@
+.\objects\port.o: ..\PORT\port.c
+.\objects\port.o: ..\INC\FreeRTOS.h
+.\objects\port.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\port.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\port.o: ..\..\FreeRTOS_LIB\FreeRTOSConfig.h
+.\objects\port.o: ..\INC\projdefs.h
+.\objects\port.o: ..\INC\portable.h
+.\objects\port.o: ..\INC\deprecated_definitions.h
+.\objects\port.o: ..\PORT\portmacro.h
+.\objects\port.o: ..\INC\mpu_wrappers.h
+.\objects\port.o: ..\INC\task.h
+.\objects\port.o: ..\INC\list.h
